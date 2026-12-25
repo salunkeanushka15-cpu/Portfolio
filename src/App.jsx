@@ -1,7 +1,5 @@
-
 import "./App.css";
-import { motion } from "framer-motion";
-import profilePhoto from "./assets/portfolio.jpeg";
+import Hero from "./sections/Hero";
 import GitHubProjects from "./components/GitHubProjects";
 
 function App() {
@@ -26,85 +24,7 @@ function App() {
       </nav>
 
       {/* HERO SECTION */}
-      <main id="home" className="hero">
-
-        <motion.div
-          className="hero-left"
-          initial={{ opacity: 0, x: -35 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8 }}
-        >
-          <div className="availability">
-            <span className="status-dot"></span>
-            OPEN TO INTERNSHIP OPPORTUNITIES
-          </div>
-
-          <p className="intro">HELLO, I'M</p>
-
-          <h1>
-            Anushka
-            <br />
-            <span>Salunke.</span>
-          </h1>
-
-          <h2>
-            Software Engineer <span>&</span> AI Enthusiast
-          </h2>
-
-          <p className="hero-description">
-            I build thoughtful software solutions and explore
-            the possibilities of Artificial Intelligence.
-            Turning ideas into meaningful digital experiences.
-          </p>
-
-          <div className="hero-buttons">
-            <a href="#projects" className="primary-button">
-              Explore My Work ↗
-            </a>
-
-            <a href="#about" className="secondary-button">
-              More About Me
-            </a>
-          </div>
-
-          <div className="hero-socials">
-            <span>FIND ME ON</span>
-            <a href="https://github.com/" target="_blank">GitHub ↗</a>
-            <a href="https://linkedin.com/" target="_blank">LinkedIn ↗</a>
-          </div>
-        </motion.div>
-
-        <motion.div
-          className="hero-right"
-          initial={{ opacity: 0, x: 35 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.9, delay: 0.2 }}
-        >
-          <div className="profile-image-wrapper">
-            <img
-              src={profilePhoto}
-              alt="Anushka Salunke"
-              className="profile-photo"
-            />
-          </div>
-
-          <div className="floating-card">
-            <span className="card-icon">✳</span>
-            <div>
-              <strong>Building & Learning</strong>
-              <p>One project at a time.</p>
-            </div>
-          </div>
-
-          <div className="hero-number">01 / 05</div>
-        </motion.div>
-
-      </main>
-
-      <div className="hero-bottom">
-        <span>BASED IN PUNE, INDIA</span>
-        <span>SCROLL TO EXPLORE ↓</span>
-      </div>
+      <Hero />
 
 
       {/* ABOUT SECTION */}
